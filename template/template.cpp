@@ -25,6 +25,18 @@ void submod(ll &a, ll b) {a = (a-b+MOD)%MOD;}
 void timesmod(ll &a, ll b) {a = (a*b)%MOD;}
 ll POW(ll a, ll b) {ll res=1; do{if(b%2)timesmod(res,a);timesmod(a,a);}while(b>>=1); return res;}
 void dividemod(ll &a, ll b){a = a * POW(b, MOD-2) % MOD;}
+#ifdef DEBUG
+template<class T> void pr(const T &x){
+    if constexpr(requires{x.F;}) cerr << "( ", pr(x.F), pr(x.S), cerr << ") ";
+    else if constexpr(requires{cerr << x;}) cerr << x << ' ';
+    else if constexpr(requires{x.begin();}){cerr << "{ "; for(auto u: x) pr(u); cerr << "} ";}
+    else for(auto q = x; !q.empty(); q.pop())
+        if constexpr(requires{q.top();}) pr(q.top()); else pr(q.front());
+}
+#define DB(...) cerr << "[" << #__VA_ARGS__ << "] ", [](auto... x){(pr(x), ...);}(__VA_ARGS__), cerr << endl
+#else
+#define DB(...)
+#endif
 template<typename T>
 void print(T a){
     for(auto u: a){

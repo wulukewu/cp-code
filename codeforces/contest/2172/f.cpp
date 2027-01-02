@@ -1,3 +1,24 @@
+/*
+'##:::::::'##::::'##:'##:::'##:'########:
+ ##::::::: ##:::: ##: ##::'##:: ##.....::
+ ##::::::: ##:::: ##: ##:'##::: ##:::::::
+ ##::::::: ##:::: ##: #####:::: ######:::
+ ##::::::: ##:::: ##: ##. ##::: ##...::::
+ ##::::::: ##:::: ##: ##:. ##:: ##:::::::
+ ########:. #######:: ##::. ##: ########:
+........:::.......:::..::::..::........::
+
+ CODEFORCES // 2172F // Cluster Computing System
+ https://codeforces.com/contest/2172/problem/F
+
+ AC // C++17 (GCC 7-32) // 328 ms // 1.1 MiB
+ #401582245 // 2026-12-10 22:50:53 +0800 // 2 attempts
+ rating 1600 // graphs, greedy, math
+ https://codeforces.com/contest/2172/submission/401582245
+
+ cp-code:submission-metadata
+*/
+
 #include <bits/stdc++.h>
 using namespace std;
 #define F first

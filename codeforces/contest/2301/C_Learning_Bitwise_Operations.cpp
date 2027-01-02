@@ -1,3 +1,24 @@
+/*
+'##:::::::'##::::'##:'##:::'##:'########:
+ ##::::::: ##:::: ##: ##::'##:: ##.....::
+ ##::::::: ##:::: ##: ##:'##::: ##:::::::
+ ##::::::: ##:::: ##: #####:::: ######:::
+ ##::::::: ##:::: ##: ##. ##::: ##...::::
+ ##::::::: ##:::: ##: ##:. ##:: ##:::::::
+ ########:. #######:: ##::. ##: ########:
+........:::.......:::..::::..::........::
+
+ CODEFORCES // 2301C // Learning Bitwise Operations
+ https://codeforces.com/contest/2301/problem/C
+
+ AC // C++20 (GCC 13-64) // 375 ms // 14.5 MiB
+ #404026930 // 2026-12-29 23:06:21 +0800
+ rating 1300 // binary search, bitmasks, divide and conquer
+ https://codeforces.com/contest/2301/submission/404026930
+
+ cp-code:submission-metadata
+*/
+
 #include <bits/stdc++.h>
 using namespace std;
 

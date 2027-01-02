@@ -1,3 +1,24 @@
+/*
+'##:::::::'##::::'##:'##:::'##:'########:
+ ##::::::: ##:::: ##: ##::'##:: ##.....::
+ ##::::::: ##:::: ##: ##:'##::: ##:::::::
+ ##::::::: ##:::: ##: #####:::: ######:::
+ ##::::::: ##:::: ##: ##. ##::: ##...::::
+ ##::::::: ##:::: ##: ##:. ##:: ##:::::::
+ ########:. #######:: ##::. ##: ########:
+........:::.......:::..::::..::........::
+
+ CODEFORCES // 2172M // Maximum Distance To Port
+ https://codeforces.com/contest/2172/problem/M
+
+ AC // C++17 (GCC 7-32) // 812 ms // 7.3 MiB
+ #401565063 // 2026-12-10 20:36:05 +0800
+ rating 1400 // graphs, shortest paths
+ https://codeforces.com/contest/2172/submission/401565063
+
+ cp-code:submission-metadata
+*/
+
 #include <bits/stdc++.h>
 using namespace std;
 #define F first
